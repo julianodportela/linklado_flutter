@@ -16,6 +16,8 @@ import android.view.inputmethod.InputMethodManager
 import android.widget.LinearLayout
 import android.widget.PopupWindow
 import android.widget.TextView
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import android.view.KeyEvent as AndroidKeyEvent
 
 class Linklado : InputMethodService() {
@@ -122,8 +124,18 @@ class Linklado : InputMethodService() {
                 ViewGroup.LayoutParams.WRAP_CONTENT
             )
         }
+        ViewCompat.setOnApplyWindowInsetsListener(rootView) { view, insets ->
+            val bottomPad = insets.getInsets(WindowInsetsCompat.Type.navigationBars()).bottom
+            view.setPadding(0, dp(8), 0, bottomPad)
+            insets
+        }
         buildLayer()
         return rootView
+    }
+
+    override fun onWindowShown() {
+        super.onWindowShown()
+        ViewCompat.requestApplyInsets(rootView)
     }
 
     override fun onStartInputView(info: EditorInfo?, restarting: Boolean) {
