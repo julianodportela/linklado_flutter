@@ -11,4 +11,4 @@ PRODUCT_NAME = linklado
 PRODUCT_BUNDLE_IDENTIFIER = com.linklado.linklado
 
 // The copyright displayed in application information
-PRODUCT_COPYRIGHT = Copyright © 2026 com.linklado. All rights reserved.
+PRODUCT_COPYRIGHT = Copyright © 2022-2026 Juliano Portela and Samuel Minev-Benzecry. Licensed under GPL-3.0.

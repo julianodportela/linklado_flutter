@@ -93,7 +93,7 @@ BEGIN
             VALUE "FileDescription", "linklado_flutter" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "linklado_flutter" "\0"
-            VALUE "LegalCopyright", "Copyright (C) 2022 com.linklado.tuklado. All rights reserved." "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2022-2026 Juliano Portela and Samuel Minev-Benzecry. Licensed under GPL-3.0." "\0"
             VALUE "OriginalFilename", "linklado_flutter.exe" "\0"
             VALUE "ProductName", "linklado_flutter" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
