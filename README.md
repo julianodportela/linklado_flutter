@@ -16,7 +16,7 @@ O Linklado não coleta, armazena nem transmite nenhum texto digitado.
 |---|---|
 | Android | [Google Play](https://play.google.com/store/apps/details?id=com.linklado.tuklado.tuklado_flutter) |
 | iPhone e iPad | [App Store](https://apps.apple.com/app/linklado/id6444014624) |
-| Windows | Microsoft Store |
+| Windows | [Microsoft Store](https://www.microsoft.com/store/productId/9NC03Q98DGF9) |
 | macOS | Em desenvolvimento, ainda não lançado |
 
 ## Como funciona

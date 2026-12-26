@@ -16,7 +16,7 @@ Linklado does not collect, store or transmit anything you type.
 |---|---|
 | Android | [Google Play](https://play.google.com/store/apps/details?id=com.linklado.tuklado.tuklado_flutter) |
 | iPhone and iPad | [App Store](https://apps.apple.com/app/linklado/id6444014624) |
-| Windows | Microsoft Store |
+| Windows | [Microsoft Store](https://www.microsoft.com/store/productId/9NC03Q98DGF9) |
 | macOS | In development, not yet released |
 
 ## How it works
